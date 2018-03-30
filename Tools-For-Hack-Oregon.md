@@ -4,8 +4,19 @@
 Hack Oregon uses PostgreSQLs for the database.
 PostgreSQL (or Postgres), is an object-relational database management system (ORDBMS) with an emphasis on extensibility and standards compliance. 
 As a database server, its primary functions are to store data securely and return that data in response to requests from other software applications.
+
+There are two flavors of Postgres installers:
+* EDB
+* BigSQL - This is the suggested installation
+
 To install:
 https://www.postgresql.org
+
+BigSQL uses a tool called pgc for updates.
+Use that to install PostGIS in an existing BIGSql PostGresql installation
+https://www.openscg.com/2017/02/postgis-how-to-create-a-spatial-database-with-pgc-command-line/
+- pgc update
+- pgc install postgis23-pg96
 
 More info: https://en.wikipedia.org/wiki/PostgreSQL
 
