@@ -90,6 +90,9 @@ In general, VMs provide an environment with more resources than most application
 To install:
 https://docs.docker.com/install/
 
+After installing docker use the Hack Oregon data-science-pet-containers repo to set up the Postgres environment in a docker container:
+https://github.com/hackoregon/data-science-pet-containers#quick-start
+
 ## Docker Toolbox
 Docker Toolbox provides a way to use Docker on Windows systems that do not meet minimal system requirements for the Docker for Windows app.
 Docker Toolbox is only necessary for Windows 10 Home, or earlier editions.
