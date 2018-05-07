@@ -4,6 +4,7 @@
 Hack Oregon uses PostgreSQLs for the database.
 PostgreSQL (or Postgres), is an object-relational database management system (ORDBMS) with an emphasis on extensibility and standards compliance. 
 As a database server, its primary functions are to store data securely and return that data in response to requests from other software applications.
+We want to use PostgreSQL 9, since that is most compatible with AWS.
 
 There are two flavors of Postgres installers:
 * EDB
